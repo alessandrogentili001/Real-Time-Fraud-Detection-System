@@ -1,0 +1,371 @@
+[2025-09-04T09:15:04.904+0000] {processor.py:186} INFO - Started process (PID=53) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:15:04.907+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:15:04.912+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:15:04.911+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:15:04.928+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:15:05.007+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:15:05.007+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:15:05.066+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:15:05.065+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:15:05.100+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.205 seconds
+[2025-09-04T09:15:35.186+0000] {processor.py:186} INFO - Started process (PID=60) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:15:35.208+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:15:35.213+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:15:35.212+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:15:35.237+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:15:35.281+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:15:35.280+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:15:35.335+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:15:35.335+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:15:35.375+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.203 seconds
+[2025-09-04T09:16:05.529+0000] {processor.py:186} INFO - Started process (PID=68) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:16:05.550+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:16:05.558+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:16:05.558+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:16:05.574+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:16:05.618+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:16:05.618+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:16:05.659+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:16:05.658+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:16:05.698+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.176 seconds
+[2025-09-04T09:16:35.914+0000] {processor.py:186} INFO - Started process (PID=76) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:16:35.918+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:16:35.921+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:16:35.921+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:16:35.935+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:16:35.976+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:16:35.976+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:16:36.011+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:16:36.010+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:16:36.065+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.159 seconds
+[2025-09-04T09:17:06.327+0000] {processor.py:186} INFO - Started process (PID=83) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:17:06.350+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:17:06.354+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:17:06.353+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:17:06.371+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:17:06.418+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:17:06.418+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:17:06.451+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:17:06.451+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:17:06.505+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.192 seconds
+[2025-09-04T09:17:36.572+0000] {processor.py:186} INFO - Started process (PID=90) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:17:36.595+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:17:36.599+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:17:36.599+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:17:36.619+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:17:36.669+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:17:36.668+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:17:36.707+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:17:36.707+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:17:36.761+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.202 seconds
+[2025-09-04T09:18:07.092+0000] {processor.py:186} INFO - Started process (PID=97) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:18:07.113+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:18:07.116+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:18:07.116+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:18:07.143+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:18:07.185+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:18:07.185+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:18:07.223+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:18:07.222+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:18:07.278+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.196 seconds
+[2025-09-04T09:18:39.437+0000] {processor.py:186} INFO - Started process (PID=104) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:18:39.459+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:18:39.466+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:18:39.466+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:18:39.478+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:18:39.540+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:18:39.540+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:18:39.567+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:18:39.567+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:18:39.598+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.172 seconds
+[2025-09-04T09:19:11.938+0000] {processor.py:186} INFO - Started process (PID=111) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:19:11.941+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:19:11.944+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:19:11.943+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:19:11.961+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:19:12.006+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:19:12.006+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:19:12.044+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:19:12.044+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:19:12.097+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.172 seconds
+[2025-09-04T09:19:43.272+0000] {processor.py:186} INFO - Started process (PID=118) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:19:43.276+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:19:43.281+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:19:43.281+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:19:43.307+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:19:43.359+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:19:43.359+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:19:43.403+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:19:43.402+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:19:43.463+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.204 seconds
+[2025-09-04T09:20:15.736+0000] {processor.py:186} INFO - Started process (PID=124) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:20:15.738+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:20:15.752+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:20:15.752+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:20:15.773+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:20:15.816+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:20:15.815+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:20:15.860+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:20:15.859+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:20:15.906+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.187 seconds
+[2025-09-04T09:20:48.240+0000] {processor.py:186} INFO - Started process (PID=132) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:20:48.261+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:20:48.265+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:20:48.264+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:20:48.312+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:20:48.420+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:20:48.419+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:20:48.553+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:20:48.553+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:20:48.653+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.455 seconds
+[2025-09-04T09:21:20.624+0000] {processor.py:186} INFO - Started process (PID=140) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:21:20.935+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:21:21.070+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:21:21.070+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:21:21.760+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:21:22.242+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:21:22.242+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:21:22.848+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:21:22.848+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:21:23.238+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 2.807 seconds
+[2025-09-04T09:21:53.462+0000] {processor.py:186} INFO - Started process (PID=147) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:21:53.467+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:21:53.478+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:21:53.477+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:21:53.540+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:21:53.671+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:21:53.671+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:21:53.811+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:21:53.810+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:21:53.910+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.469 seconds
+[2025-09-04T09:22:24.702+0000] {processor.py:186} INFO - Started process (PID=154) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:22:24.815+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:22:24.858+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:22:24.857+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:22:24.963+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:22:25.175+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:22:25.175+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:22:25.595+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:22:25.595+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:22:25.835+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 1.185 seconds
+[2025-09-04T09:22:56.260+0000] {processor.py:186} INFO - Started process (PID=161) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:22:56.320+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:22:56.323+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:22:56.323+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:22:56.394+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:22:56.583+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:22:56.582+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:22:56.688+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:22:56.688+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:22:56.766+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.535 seconds
+[2025-09-04T09:23:28.400+0000] {processor.py:186} INFO - Started process (PID=168) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:23:28.438+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:23:28.460+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:23:28.453+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:23:28.569+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:23:28.764+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:23:28.763+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:23:28.941+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:23:28.941+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:23:29.051+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.697 seconds
+[2025-09-04T09:24:00.239+0000] {processor.py:186} INFO - Started process (PID=174) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:24:00.242+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:24:00.245+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:24:00.244+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:24:00.260+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:24:00.309+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:24:00.308+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:24:00.347+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:24:00.347+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:24:00.373+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.142 seconds
+[2025-09-04T09:24:32.492+0000] {processor.py:186} INFO - Started process (PID=180) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:24:32.493+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:24:32.495+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:24:32.495+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:24:32.505+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:24:32.528+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:24:32.528+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:24:32.545+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:24:32.545+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:24:32.562+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.076 seconds
+[2025-09-04T09:25:04.693+0000] {processor.py:186} INFO - Started process (PID=187) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:25:04.696+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:25:04.698+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:25:04.698+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:25:04.708+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:25:04.733+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:25:04.732+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:25:04.752+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:25:04.752+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:25:04.766+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.078 seconds
+[2025-09-04T09:25:37.078+0000] {processor.py:186} INFO - Started process (PID=194) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:25:37.080+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:25:37.083+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:25:37.083+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:25:37.096+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:25:37.126+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:25:37.125+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:25:37.155+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:25:37.155+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:25:37.187+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.122 seconds
+[2025-09-04T09:26:09.428+0000] {processor.py:186} INFO - Started process (PID=201) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:26:09.431+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:26:09.444+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:26:09.443+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:26:09.463+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:26:09.521+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:26:09.521+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:26:09.552+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:26:09.551+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:26:09.573+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.162 seconds
+[2025-09-04T09:26:40.741+0000] {processor.py:186} INFO - Started process (PID=208) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:26:40.744+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:26:40.746+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:26:40.745+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:26:40.753+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:26:40.772+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:26:40.772+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:26:40.788+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:26:40.788+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:26:40.802+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.066 seconds
+[2025-09-04T09:27:12.928+0000] {processor.py:186} INFO - Started process (PID=215) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:27:12.931+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:27:12.933+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:27:12.933+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:27:12.941+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:27:12.962+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:27:12.961+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:27:12.980+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:27:12.980+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:27:12.993+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.070 seconds
+[2025-09-04T09:27:45.243+0000] {processor.py:186} INFO - Started process (PID=222) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:27:45.246+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:27:45.247+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:27:45.247+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:27:45.256+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:27:45.276+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:27:45.276+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:27:45.293+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:27:45.293+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:27:45.306+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.067 seconds
+[2025-09-04T09:28:17.470+0000] {processor.py:186} INFO - Started process (PID=228) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:28:17.471+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:28:17.473+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:28:17.473+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:28:17.481+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:28:17.501+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:28:17.501+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:28:17.519+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:28:17.519+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:28:17.531+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.066 seconds
+[2025-09-04T09:28:49.792+0000] {processor.py:186} INFO - Started process (PID=235) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:28:49.795+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:28:49.797+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:28:49.797+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:28:49.809+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:28:49.838+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:28:49.838+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:28:49.869+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:28:49.869+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:28:49.887+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.102 seconds
+[2025-09-04T09:29:21.092+0000] {processor.py:186} INFO - Started process (PID=242) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:29:21.093+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:29:21.096+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:29:21.096+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:29:21.106+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:29:21.128+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:29:21.128+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:29:21.147+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:29:21.147+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:29:21.161+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.076 seconds
+[2025-09-04T09:29:53.272+0000] {processor.py:186} INFO - Started process (PID=249) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:29:53.275+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:29:53.277+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:29:53.277+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:29:53.284+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:29:53.303+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:29:53.303+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:29:53.319+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:29:53.319+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:29:53.335+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.066 seconds
+[2025-09-04T09:30:25.704+0000] {processor.py:186} INFO - Started process (PID=256) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:30:25.707+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:30:25.709+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:30:25.709+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:30:25.720+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:30:25.746+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:30:25.746+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:30:25.769+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:30:25.768+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:30:25.789+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.091 seconds
+[2025-09-04T09:30:57.953+0000] {processor.py:186} INFO - Started process (PID=263) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:30:57.953+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:30:57.955+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:30:57.955+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:30:57.966+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:30:57.987+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:30:57.987+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:30:58.005+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:30:58.004+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:30:58.021+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.073 seconds
+[2025-09-04T09:31:30.252+0000] {processor.py:186} INFO - Started process (PID=270) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:31:30.255+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:31:30.257+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:31:30.256+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:31:30.264+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:31:30.282+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:31:30.282+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:31:30.298+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:31:30.298+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:31:30.310+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.062 seconds
+[2025-09-04T09:32:02.466+0000] {processor.py:186} INFO - Started process (PID=277) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:32:02.467+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:32:02.469+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:32:02.469+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:32:02.479+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:32:02.500+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:32:02.500+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:32:02.517+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:32:02.516+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:32:02.530+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.069 seconds
+[2025-09-04T09:32:33.694+0000] {processor.py:186} INFO - Started process (PID=284) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:32:33.696+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:32:33.698+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:32:33.698+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:32:33.707+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:32:33.729+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:32:33.729+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:32:33.746+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:32:33.746+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:32:33.758+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.069 seconds
+[2025-09-04T09:33:05.987+0000] {processor.py:186} INFO - Started process (PID=291) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:33:05.988+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:33:05.990+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:33:05.989+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:33:05.997+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:33:06.019+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:33:06.019+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:33:06.038+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:33:06.037+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:33:06.052+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.070 seconds
+[2025-09-04T09:33:38.256+0000] {processor.py:186} INFO - Started process (PID=298) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:33:38.258+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:33:38.261+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:33:38.260+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:33:38.269+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:33:38.287+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:33:38.287+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:33:38.303+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:33:38.303+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:33:38.316+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.064 seconds
+[2025-09-04T09:34:10.480+0000] {processor.py:186} INFO - Started process (PID=305) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:34:10.481+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T09:34:10.482+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:34:10.482+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:34:10.489+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T09:34:10.507+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:34:10.507+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T09:34:10.524+0000] {logging_mixin.py:190} INFO - [2025-09-04T09:34:10.524+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T09:34:10.538+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.062 seconds
+[2025-09-04T10:31:24.585+0000] {processor.py:186} INFO - Started process (PID=70) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:31:24.587+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T10:31:24.591+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:31:24.591+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:31:24.624+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:31:24.725+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:31:24.724+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T10:31:24.822+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:31:24.821+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T10:31:24.864+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.293 seconds
+[2025-09-04T10:31:55.032+0000] {processor.py:186} INFO - Started process (PID=77) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:31:55.036+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T10:31:55.039+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:31:55.038+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:31:55.051+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:31:55.086+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:31:55.085+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T10:31:55.120+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:31:55.120+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T10:31:55.144+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.120 seconds
+[2025-09-04T10:32:25.411+0000] {processor.py:186} INFO - Started process (PID=78) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:32:25.414+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T10:32:25.415+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:32:25.415+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:32:25.422+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:32:25.444+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:32:25.444+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T10:32:25.460+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:32:25.460+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T10:32:25.475+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.068 seconds
+[2025-09-04T10:32:55.803+0000] {processor.py:186} INFO - Started process (PID=85) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:32:55.805+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T10:32:55.807+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:32:55.806+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:32:55.816+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:32:55.837+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:32:55.837+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T10:32:55.854+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:32:55.854+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T10:32:55.871+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.073 seconds
+[2025-09-04T10:33:26.228+0000] {processor.py:186} INFO - Started process (PID=92) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:33:26.231+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T10:33:26.233+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:33:26.233+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:33:26.240+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:33:26.257+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:33:26.257+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T10:33:26.275+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:33:26.274+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T10:33:26.287+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.064 seconds
+[2025-09-04T10:33:56.567+0000] {processor.py:186} INFO - Started process (PID=99) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:33:56.570+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T10:33:56.572+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:33:56.571+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:33:56.578+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:33:56.597+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:33:56.597+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T10:33:56.614+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:33:56.614+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T10:33:56.627+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.064 seconds
+[2025-09-04T10:34:26.980+0000] {processor.py:186} INFO - Started process (PID=106) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:34:26.981+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T10:34:26.982+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:34:26.982+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:34:26.990+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:34:27.009+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:34:27.008+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T10:34:27.025+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:34:27.025+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T10:34:27.038+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.062 seconds
+[2025-09-04T10:34:57.400+0000] {processor.py:186} INFO - Started process (PID=113) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:34:57.403+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T10:34:57.405+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:34:57.405+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:34:57.416+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:34:57.442+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:34:57.442+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T10:34:57.465+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:34:57.464+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T10:34:57.484+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.090 seconds
+[2025-09-04T10:35:27.791+0000] {processor.py:186} INFO - Started process (PID=120) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:35:27.793+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T10:35:27.795+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:35:27.794+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:35:27.802+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:35:27.821+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:35:27.821+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T10:35:27.840+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:35:27.839+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T10:35:27.853+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.066 seconds
+[2025-09-04T10:35:58.158+0000] {processor.py:186} INFO - Started process (PID=127) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:35:58.160+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T10:35:58.162+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:35:58.162+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:35:58.171+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:35:58.197+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:35:58.196+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T10:35:58.224+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:35:58.224+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T10:35:58.243+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.092 seconds
+[2025-09-04T10:36:28.553+0000] {processor.py:186} INFO - Started process (PID=134) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:36:28.554+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T10:36:28.556+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:36:28.556+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:36:28.563+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:36:28.582+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:36:28.582+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T10:36:28.599+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:36:28.599+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T10:36:28.612+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.065 seconds
+[2025-09-04T10:48:51.236+0000] {processor.py:186} INFO - Started process (PID=66) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:48:51.237+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T10:48:51.242+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:48:51.241+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:48:51.290+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:48:51.447+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:48:51.446+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T10:48:51.532+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:48:51.531+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T10:48:51.576+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.361 seconds
+[2025-09-04T10:49:21.713+0000] {processor.py:186} INFO - Started process (PID=73) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:49:21.716+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T10:49:21.717+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:49:21.717+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:49:21.728+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:49:21.750+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:49:21.750+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T10:49:21.769+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:49:21.769+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T10:49:21.783+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.074 seconds
+[2025-09-04T10:49:52.065+0000] {processor.py:186} INFO - Started process (PID=80) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:49:52.068+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T10:49:52.069+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:49:52.069+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:49:52.077+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:49:52.100+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:49:52.100+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T10:49:52.118+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:49:52.118+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T10:49:52.131+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.071 seconds
+[2025-09-04T10:50:22.417+0000] {processor.py:186} INFO - Started process (PID=87) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:50:22.420+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T10:50:22.422+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:50:22.422+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:50:22.429+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:50:22.449+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:50:22.449+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T10:50:22.466+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:50:22.466+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T10:50:22.488+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.077 seconds
+[2025-09-04T10:50:52.851+0000] {processor.py:186} INFO - Started process (PID=94) to work on /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:50:52.855+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/fraud_detection_training_dag.py for tasks to queue
+[2025-09-04T10:50:52.857+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:50:52.857+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:50:52.866+0000] {processor.py:925} INFO - DAG(s) 'fraud_detection_training' retrieved from /opt/airflow/dags/fraud_detection_training_dag.py
+[2025-09-04T10:50:52.890+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:50:52.890+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-09-04T10:50:52.908+0000] {logging_mixin.py:190} INFO - [2025-09-04T10:50:52.907+0000] {dag.py:4180} INFO - Setting next_dagrun for fraud_detection_training to 2025-09-04 03:00:00+00:00, run_after=2025-09-05 03:00:00+00:00
+[2025-09-04T10:50:52.930+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/fraud_detection_training_dag.py took 0.084 seconds

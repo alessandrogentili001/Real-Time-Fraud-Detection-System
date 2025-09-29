@@ -1,0 +1,15 @@
+xgboost
+mlflow
+kafka-python
+python-dotenv
+pyyaml
+catboost
+pyspark
+lightgbm
+imblearn
+pandas
+scikit-learn==1.4.2
+joblib==1.3.2
+boto3
+tqdm
+tqdm-joblib
